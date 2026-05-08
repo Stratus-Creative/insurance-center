@@ -116,8 +116,9 @@ export default function Header() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="lg:hidden p-2 text-[#0c2340]"
+            className="lg:hidden flex items-center justify-center min-w-[44px] min-h-[44px] text-[#0c2340]"
             aria-label="Toggle menu"
+            aria-expanded={isMobileMenuOpen}
           >
             {isMobileMenuOpen ? (
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -140,7 +141,7 @@ export default function Header() {
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsMobileMenuOpen(false)}
-                  className={`font-medium py-3 px-4 rounded-lg transition-colors ${
+                  className={`font-medium py-3 px-4 rounded-lg transition-colors min-h-[44px] flex items-center ${
                     pathname === link.href
                       ? 'bg-[#0c2340] text-white'
                       : 'text-[#334155] hover:bg-[#f1f5f9]'
@@ -152,7 +153,7 @@ export default function Header() {
               <hr className="my-2 border-[#e2e8f0]" />
               <a
                 href="tel:7067224818"
-                className="flex items-center gap-2 text-[#0c2340] font-semibold py-3 px-4"
+                className="flex items-center gap-2 text-[#0c2340] font-semibold py-3 px-4 min-h-[44px]"
               >
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />

@@ -81,7 +81,7 @@ export default function Testimonials() {
 
         {/* Featured Testimonial */}
         <div className={`mb-12 ${isVisible ? 'animate-fade-in-up delay-200' : 'opacity-0'}`}>
-          <div className="bg-white rounded-3xl p-8 lg:p-12 shadow-xl max-w-4xl mx-auto relative">
+          <div className="bg-white rounded-3xl p-5 sm:p-8 lg:p-12 shadow-xl max-w-4xl mx-auto relative">
             {/* Quote Icon */}
             <div className="absolute -top-6 left-8 w-12 h-12 bg-[#c9a962] rounded-xl flex items-center justify-center shadow-lg">
               <svg className="w-6 h-6 text-[#0c2340]" fill="currentColor" viewBox="0 0 24 24">
@@ -100,7 +100,7 @@ export default function Testimonials() {
               </div>
 
               {/* Testimonial Content */}
-              <p className="text-xl lg:text-2xl text-[#334155] leading-relaxed mb-8 italic" style={{ fontFamily: 'Playfair Display, serif' }}>
+              <p className="text-base sm:text-xl lg:text-2xl text-[#334155] leading-relaxed mb-8 italic" style={{ fontFamily: 'Playfair Display, serif' }}>
                 &ldquo;{testimonials[activeIndex].content}&rdquo;
               </p>
 
@@ -121,18 +121,21 @@ export default function Testimonials() {
             </div>
 
             {/* Navigation Dots */}
-            <div className="flex items-center justify-center gap-2 mt-8">
+            <div className="flex items-center justify-center gap-1 mt-8">
               {testimonials.map((_, index) => (
                 <button
                   key={index}
                   onClick={() => setActiveIndex(index)}
-                  className={`w-3 h-3 rounded-full transition-all ${
-                    index === activeIndex
-                      ? 'bg-[#c9a962] w-8'
-                      : 'bg-[#e2e8f0] hover:bg-[#cbd5e1]'
-                  }`}
+                  className="flex items-center justify-center min-w-[44px] min-h-[44px]"
                   aria-label={`Go to testimonial ${index + 1}`}
-                />
+                  aria-current={index === activeIndex ? 'true' : undefined}
+                >
+                  <span className={`block rounded-full transition-all duration-300 ${
+                    index === activeIndex
+                      ? 'bg-[#c9a962] w-8 h-3'
+                      : 'bg-[#e2e8f0] hover:bg-[#cbd5e1] w-3 h-3'
+                  }`} />
+                </button>
               ))}
             </div>
           </div>

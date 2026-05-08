@@ -3,21 +3,21 @@
 import { useEffect, useRef, useState } from 'react';
 
 const carriers = [
-  { name: 'Progressive', logo: 'https://the-insurance-center.com/wp-content/uploads/company-logo-progressive.png' },
-  { name: 'Travelers', logo: 'https://the-insurance-center.com/wp-content/uploads/insurance-logos-travelers-companies.png' },
-  { name: 'Allstate', logo: 'https://the-insurance-center.com/wp-content/uploads/company-logo-allstate.png' },
-  { name: 'Auto Owners', logo: 'https://the-insurance-center.com/wp-content/uploads/insurance-logos-auto-owners.png' },
-  { name: 'State Auto', logo: 'https://the-insurance-center.com/wp-content/uploads/insurance-logos-state-auto.png' },
-  { name: 'Mercury', logo: 'https://the-insurance-center.com/wp-content/uploads/insurance-logos-mercury-insurance.png' },
-  { name: 'Universal', logo: 'https://the-insurance-center.com/wp-content/uploads/UniversalLogo.jpg' },
-  { name: 'Foremost', logo: 'https://the-insurance-center.com/wp-content/uploads/company-logo-foremost.png' },
-  { name: 'National General', logo: 'https://the-insurance-center.com/wp-content/uploads/insurance-logos-national-general.png' },
-  { name: 'Southern Trust', logo: 'https://the-insurance-center.com/wp-content/uploads/insurance-logos-southern-trust.png' },
-  { name: 'Main Street America', logo: 'https://the-insurance-center.com/wp-content/uploads/insurance-logos-main-street.png' },
-  { name: 'Grange', logo: 'https://the-insurance-center.com/wp-content/uploads/insurance-logos-grange.png' },
-  { name: 'Safeco', logo: 'https://the-insurance-center.com/wp-content/uploads/logo-safeco.png' },
-  { name: 'Acuity', logo: 'https://the-insurance-center.com/wp-content/uploads/logo-acuitypng.png' },
-  { name: 'Openly', logo: 'https://the-insurance-center.com/wp-content/uploads/logo-openly.png' },
+  { name: 'Progressive', logo: '/carriers/company-logo-progressive.png' },
+  { name: 'Travelers', logo: '/carriers/insurance-logos-travelers-companies.png' },
+  { name: 'Allstate', logo: '/carriers/company-logo-allstate.png' },
+  { name: 'Auto Owners', logo: '/carriers/insurance-logos-auto-owners.png' },
+  { name: 'State Auto', logo: '/carriers/insurance-logos-state-auto.png' },
+  { name: 'Mercury', logo: '/carriers/insurance-logos-mercury-insurance.png' },
+  { name: 'Universal', logo: '/carriers/UniversalLogo.jpg' },
+  { name: 'Foremost', logo: '/carriers/company-logo-foremost.png' },
+  { name: 'National General', logo: '/carriers/insurance-logos-national-general.png' },
+  { name: 'Southern Trust', logo: '/carriers/insurance-logos-southern-trust.png' },
+  { name: 'Main Street America', logo: '/carriers/insurance-logos-main-street.png' },
+  { name: 'Grange', logo: '/carriers/insurance-logos-grange.png' },
+  { name: 'Safeco', logo: '/carriers/logo-safeco.png' },
+  { name: 'Acuity', logo: '/carriers/logo-acuitypng.png' },
+  { name: 'Openly', logo: '/carriers/logo-openly.png' },
 ];
 
 export default function Carriers() {

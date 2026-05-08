@@ -81,7 +81,7 @@ export default function Footer() {
                 href="https://www.facebook.com/people/The-Insurance-Center/100057550655036/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-[#c9a962] hover:text-[#0c2340] transition-all"
+                className="w-11 h-11 bg-white/10 rounded-lg flex items-center justify-center hover:bg-[#c9a962] hover:text-[#0c2340] transition-all"
                 aria-label="Facebook"
               >
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -96,16 +96,16 @@ export default function Footer() {
             <h4 className="text-lg font-bold mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
               Insurance Services
             </h4>
-            <ul className="space-y-3">
+            <ul className="space-y-1">
               {services.map((service, index) => (
                 <li key={index}>
                   {service.href ? (
                     <Link
                       href={service.href}
                       scroll={true}
-                      className="text-[#94a3b8] hover:text-[#c9a962] transition-colors flex items-center gap-2"
+                      className="text-[#94a3b8] hover:text-[#c9a962] transition-colors flex items-center gap-2 py-2 min-h-[44px]"
                     >
-                      <svg className="w-4 h-4 text-[#c9a962]" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-4 h-4 text-[#c9a962] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clipRule="evenodd" />
                       </svg>
                       {service.name}
@@ -113,9 +113,9 @@ export default function Footer() {
                   ) : (
                     <button
                       onClick={() => handleScrollLink(service.scrollTo!)}
-                      className="text-[#94a3b8] hover:text-[#c9a962] transition-colors flex items-center gap-2"
+                      className="text-[#94a3b8] hover:text-[#c9a962] transition-colors flex items-center gap-2 py-2 min-h-[44px] w-full text-left"
                     >
-                      <svg className="w-4 h-4 text-[#c9a962]" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-4 h-4 text-[#c9a962] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clipRule="evenodd" />
                       </svg>
                       {service.name}
@@ -131,16 +131,16 @@ export default function Footer() {
             <h4 className="text-lg font-bold mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
               Quick Links
             </h4>
-            <ul className="space-y-3">
+            <ul className="space-y-1">
               {company.map((link, index) => (
                 <li key={index}>
                   {link.href ? (
                     <Link
                       href={link.href}
                       scroll={true}
-                      className="text-[#94a3b8] hover:text-[#c9a962] transition-colors flex items-center gap-2"
+                      className="text-[#94a3b8] hover:text-[#c9a962] transition-colors flex items-center gap-2 py-2 min-h-[44px]"
                     >
-                      <svg className="w-4 h-4 text-[#c9a962]" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-4 h-4 text-[#c9a962] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clipRule="evenodd" />
                       </svg>
                       {link.name}
@@ -148,9 +148,9 @@ export default function Footer() {
                   ) : (
                     <button
                       onClick={() => handleScrollLink(link.scrollTo!)}
-                      className="text-[#94a3b8] hover:text-[#c9a962] transition-colors flex items-center gap-2"
+                      className="text-[#94a3b8] hover:text-[#c9a962] transition-colors flex items-center gap-2 py-2 min-h-[44px] w-full text-left"
                     >
-                      <svg className="w-4 h-4 text-[#c9a962]" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-4 h-4 text-[#c9a962] flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clipRule="evenodd" />
                       </svg>
                       {link.name}
@@ -235,8 +235,8 @@ export default function Footer() {
             <p className="text-sm text-[#94a3b8]">
               &copy; 2025 The Insurance Center. All rights reserved.
             </p>
-            <div className="flex items-center gap-6 text-sm">
-              <Link href="/privacy" className="text-[#94a3b8] hover:text-[#c9a962] transition-colors">
+            <div className="flex items-center gap-4 text-sm">
+              <Link href="/privacy" className="text-[#94a3b8] hover:text-[#c9a962] transition-colors py-2 min-h-[44px] inline-flex items-center">
                 Privacy Policy
               </Link>
             </div>

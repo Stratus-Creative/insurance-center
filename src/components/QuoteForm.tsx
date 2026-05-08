@@ -179,8 +179,8 @@ export default function QuoteForm() {
         </svg>
       </div>
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Left Content */}
           <div className={`${isVisible ? 'animate-slide-in-left' : 'opacity-0'}`}>
             <div className="w-12 h-1 bg-[#c9a962] rounded mb-6" />
@@ -235,7 +235,7 @@ export default function QuoteForm() {
 
           {/* Right Content - Form */}
           <div className={`${isVisible ? 'animate-slide-in-right' : 'opacity-0'}`}>
-            <form onSubmit={handleSubmit} className="bg-white rounded-3xl p-8 lg:p-10 shadow-2xl">
+            <form onSubmit={handleSubmit} className="bg-white rounded-3xl p-5 sm:p-8 lg:p-10 shadow-2xl">
               <h3 className="text-2xl font-bold text-[#0c2340] mb-6" style={{ fontFamily: 'Playfair Display, serif' }}>
                 Request a Quote
               </h3>
@@ -245,13 +245,13 @@ export default function QuoteForm() {
                 <label className="block text-sm font-semibold text-[#334155] mb-3">
                   What type of insurance do you need?
                 </label>
-                <div className="grid grid-cols-4 gap-2 mb-3">
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 mb-3">
                   {insuranceTypes.map((type) => (
                     <button
                       key={type.id}
                       type="button"
                       onClick={() => handleTypeClick(type.id)}
-                      className={`relative flex flex-col items-center p-3 rounded-xl border-2 transition-all ${
+                      className={`relative flex flex-col items-center p-3 min-h-[60px] rounded-xl border-2 transition-all ${
                         isTypeSelected(type.id)
                           ? 'border-[#0d9488] bg-[#0d9488]/10'
                           : 'border-[#e2e8f0] hover:border-[#c9a962]/50'
@@ -324,7 +324,7 @@ export default function QuoteForm() {
                   )}
                 </div>
 
-                <div className="grid grid-cols-2 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label htmlFor="email" className="block text-sm font-semibold text-[#334155] mb-2">
                       Email *

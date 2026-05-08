@@ -30,8 +30,8 @@ export default function Hero() {
       <div className="absolute top-1/3 right-1/3 w-2 h-2 bg-[#0d9488] rounded-full animate-float delay-300 opacity-60" />
       <div className="absolute bottom-1/3 right-1/4 w-4 h-4 bg-[#0c2340] rounded-full animate-float delay-500 opacity-40" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-32 lg:py-40">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-40">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-20 items-center">
           {/* Left Content */}
           <div className={`space-y-8 ${isVisible ? 'animate-slide-in-left' : 'opacity-0'}`}>
             {/* Badge */}
@@ -41,7 +41,7 @@ export default function Hero() {
             </div>
 
             {/* Headline */}
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight" style={{ fontFamily: 'Playfair Display, serif' }}>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight" style={{ fontFamily: 'Playfair Display, serif' }}>
               <span className="text-[#0c2340]">Protecting What</span>
               <br />
               <span className="text-[#0c2340]">Matters Most,</span>
@@ -101,7 +101,7 @@ export default function Hero() {
           </div>
 
           {/* Right Content - Visual */}
-          <div className={`relative ${isVisible ? 'animate-slide-in-right' : 'opacity-0'}`}>
+          <div className={`hidden lg:block relative ${isVisible ? 'animate-slide-in-right' : 'opacity-0'}`}>
             {/* Main Card */}
             <div className="relative">
               {/* Shield Illustration */}
@@ -138,7 +138,7 @@ export default function Hero() {
               </div>
 
               {/* Floating Info Cards */}
-              <div className="absolute -left-6 top-1/4 bg-white rounded-xl p-4 shadow-xl border border-[#e2e8f0] animate-float">
+              <div className="hidden sm:block absolute -left-6 top-1/4 bg-white rounded-xl p-4 shadow-xl border border-[#e2e8f0] animate-float">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-[#0d9488]/10 rounded-lg flex items-center justify-center">
                     <svg className="w-5 h-5 text-[#0d9488]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -152,7 +152,7 @@ export default function Hero() {
                 </div>
               </div>
 
-              <div className="absolute -right-4 bottom-1/4 bg-white rounded-xl p-4 shadow-xl border border-[#e2e8f0] animate-float delay-500">
+              <div className="hidden sm:block absolute -right-4 bottom-1/4 bg-white rounded-xl p-4 shadow-xl border border-[#e2e8f0] animate-float delay-500">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-[#c9a962]/10 rounded-lg flex items-center justify-center">
                     <svg className="w-5 h-5 text-[#c9a962]" fill="none" stroke="currentColor" viewBox="0 0 24 24">

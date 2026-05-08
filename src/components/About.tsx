@@ -65,8 +65,8 @@ export default function About() {
             <div className="relative">
               <div className="bg-gradient-to-br from-[#0c2340] to-[#1a3a5c] rounded-3xl p-8 lg:p-12 shadow-2xl">
                 {/* Years Badge */}
-                <div className="absolute -top-6 -right-6 w-28 h-28 bg-[#c9a962] rounded-full flex flex-col items-center justify-center shadow-xl">
-                  <span className="text-3xl font-bold text-[#0c2340]">60+</span>
+                <div className="absolute -top-4 -right-4 sm:-top-6 sm:-right-6 w-20 h-20 sm:w-28 sm:h-28 bg-[#c9a962] rounded-full flex flex-col items-center justify-center shadow-xl">
+                  <span className="text-2xl sm:text-3xl font-bold text-[#0c2340]">60+</span>
                   <span className="text-xs font-semibold text-[#0c2340] uppercase tracking-wide">Years</span>
                 </div>
 
@@ -103,7 +103,7 @@ export default function About() {
               </div>
 
               {/* Floating Elements */}
-              <div className="absolute -bottom-6 -left-6 bg-white rounded-xl p-4 shadow-xl animate-float">
+              <div className="hidden sm:block absolute -bottom-6 -left-6 bg-white rounded-xl p-4 shadow-xl animate-float">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-[#0d9488]/10 rounded-lg flex items-center justify-center">
                     <svg className="w-5 h-5 text-[#0d9488]" fill="currentColor" viewBox="0 0 20 20">
