@@ -335,23 +335,47 @@ body {
     radial-gradient(circle at 75% 75%, rgba(13, 148, 136, 0.08) 0%, transparent 50%);
 }
 
-/* ─── Page transition (fade + rise on every client navigation) ─── */
+/* ─── Page transition ───────────────────────────────────────────
+   Goal: pages flow into each other — never a fully blank frame.
+   Strategy:
+   1. Body has a cream bg so any uncovered frame doesn't show browser-white.
+   2. The fade starts at opacity 0.6 (not 0) so the new page is partly
+      visible from frame 1 — eliminates the "flash" perception.
+   3. No translate (vertical movement amplifies the empty-space feel).
+   4. Native CSS View Transitions are layered on for browsers that
+      support them (Chrome/Edge); they crossfade old → new with no
+      blank frame whatsoever.
+*/
+html {
+  background: var(--color-background);
+}
+
 @keyframes pageTransitionEnter {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  from { opacity: 0.6; }
+  to   { opacity: 1; }
 }
 .page-transition-enter {
-  animation: pageTransitionEnter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: pageTransitionEnter 0.28s cubic-bezier(0.4, 0, 0.2, 1) both;
+}
+
+/* Native View Transitions API — Chrome 111+ / Edge 111+. Browsers that
+   support this get a true crossfade between captured page states; the JS
+   class-swap above becomes a fallback for everyone else. */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.32s;
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 @media (prefers-reduced-motion: reduce) {
   .page-transition-enter {
+    animation: none !important;
+  }
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
     animation: none !important;
   }
 }
