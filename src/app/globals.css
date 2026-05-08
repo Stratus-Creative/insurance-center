@@ -350,12 +350,16 @@ html {
   background: var(--color-background);
 }
 
+/* Tiny opacity bump (0.92 → 1) over 150ms. Imperceptible as a "fade" but
+   smooths out the React unmount→mount paint boundary so it never reads as
+   a flash. The body/html cream bg covers the gap; this animation just
+   adds a hint of polish to the arrival of the new page. */
 @keyframes pageTransitionEnter {
-  from { opacity: 0.6; }
+  from { opacity: 0.92; }
   to   { opacity: 1; }
 }
 .page-transition-enter {
-  animation: pageTransitionEnter 0.28s cubic-bezier(0.4, 0, 0.2, 1) both;
+  animation: pageTransitionEnter 0.15s linear both;
 }
 
 /* Native View Transitions API — Chrome 111+ / Edge 111+. Browsers that
