@@ -1,6 +1,19 @@
+import type { Metadata } from "next";
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { ContactModalProvider } from '@/components/ContactModalProvider';
+
+export const metadata: Metadata = {
+  title: "Privacy Policy",
+  description: "Privacy policy for The Insurance Center website. Learn how we collect, use, and protect your personal information.",
+  alternates: {
+    canonical: "https://www.the-insurance-center.com/privacy",
+  },
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
 
 export default function PrivacyPolicy() {
   return (
