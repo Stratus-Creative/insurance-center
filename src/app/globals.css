@@ -46,6 +46,21 @@ html {
   scroll-behavior: smooth;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-in-up,
+  .animate-fade-in,
+  .animate-slide-in-left,
+  .animate-slide-in-right,
+  .animate-float {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
 body {
   background: var(--color-background);
   color: var(--color-foreground);
@@ -240,7 +255,13 @@ body {
 
 /* Section Styling */
 .section-padding {
-  padding: 100px 0;
+  padding: 60px 0;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding: 100px 0;
+  }
 }
 
 /* Decorative Elements */
@@ -312,4 +333,25 @@ body {
   background-image:
     radial-gradient(circle at 25% 25%, rgba(201, 169, 98, 0.1) 0%, transparent 50%),
     radial-gradient(circle at 75% 75%, rgba(13, 148, 136, 0.08) 0%, transparent 50%);
+}
+
+/* ─── Page transition (fade + rise on every client navigation) ─── */
+@keyframes pageTransitionEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.page-transition-enter {
+  animation: pageTransitionEnter 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-transition-enter {
+    animation: none !important;
+  }
 }
